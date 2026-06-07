@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Persembahan Asisten Praktikum Gambar Teknik</title>
+
+<style>
+
+/* LATAR BELAKANG BLUEPRINT GAMBAR TEKNIK */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+    padding:30px;
+
+    background:
+    linear-gradient(rgba(255,255,255,.08) 2px, transparent 2px),
+    linear-gradient(90deg, rgba(255,255,255,.08) 2px, transparent 2px),
+    linear-gradient(135deg,#00152b,#002b55,#003d7a,#00101f);
+
+    background-size:
+    50px 50px,
+    50px 50px,
+    100% 100%;
+
+    animation:gerak 10s linear infinite;
+
+}
+
+@keyframes gerak{
+
+    from{
+        background-position:0 0,0 0,0 0;
+    }
+
+    to{
+        background-position:50px 50px,50px 50px,0 0;
+    }
+
+}
+
+body::before{
+
+    content:"";
+
+    position:fixed;
+
+    width:500px;
+    height:500px;
+
+    top:-200px;
+    left:-200px;
+
+    background:cyan;
+
+    opacity:.15;
+
+    border-radius:50%;
+
+    filter:blur(150px);
+
+}
+
+body::after{
+
+    content:"";
+
+    position:fixed;
+
+    width:500px;
+    height:500px;
+
+    bottom:-200px;
+    right:-200px;
+
+    background:blue;
+
+    opacity:.15;
+
+    border-radius:50%;
+
+    filter:blur(150px);
+
+}
+
+/* KOTAK */
+
+.container{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    background:rgba(0,20,40,.7);
+
+    padding:35px;
+
+    border-radius:20px;
+
+    border:2px solid cyan;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+
+    0 0 20px cyan,
+    0 0 50px blue,
+    inset 0 0 20px rgba(255,255,255,.1);
+
+}
+
+/* JUDUL */
+
+h1{
+
+    text-align:center;
+
+    font-size:45px;
+
+    color:#00ffff;
+
+    margin-bottom:30px;
+
+    text-shadow:
+
+    0 0 10px cyan,
+    0 0 20px cyan,
+    0 0 50px blue;
+
+    animation:judul 2s infinite alternate;
+
+}
+
+@keyframes judul{
+
+    from{
+        transform:scale(1);
+    }
+
+    to{
+        transform:scale(1.03);
+    }
+
+}
+
+h2{
+
+    color:gold;
+
+    margin-top:25px;
+    margin-bottom:15px;
+
+}
+
+p{
+
+    line-height:1.8;
+
+    text-align:justify;
+
+}
+
+/* LAGU */
+
+.lagu{
+
+    background:rgba(255,255,255,.08);
+
+    padding:20px;
+
+    border-left:5px solid cyan;
+
+    border-radius:10px;
+
+    line-height:2;
+
+}
+
+/* AMANLAH */
+
+.amanlah{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-size:80px;
+
+    font-weight:bold;
+
+    letter-spacing:20px;
+
+    color:#00ffff;
+
+    text-shadow:
+
+    0 0 10px cyan,
+    0 0 20px cyan,
+    0 0 40px cyan,
+    0 0 80px blue;
+
+    animation:amanlah 1.5s infinite alternate;
+
+}
+
+@keyframes amanlah{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}
+
+.footer{
+
+    text-align:center;
+
+    margin-top:30px;
+
+    font-size:20px;
+
+    color:lightgreen;
+
+}
+
+hr{
+
+    margin:20px 0;
+
+    border:1px solid cyan;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+PERSEMBAHAN UNTUK<br>
+ASISTEN PRAKTIKUM GAMBAR TEKNIK
+</h1>
+
+<hr>
+
+<h2>Latar Belakang</h2>
+
+<p>
+
+Dalam dunia gambar teknik,
+setiap garis memiliki makna,
+setiap ukuran memiliki ketelitian,
+dan setiap revisi memiliki cerita.
+
+Kami datang membawa pensil,
+penggaris,
+mistar,
+penghapus,
+dan harapan besar untuk menghasilkan gambar terbaik.
+
+Namun perjalanan tidak selalu mudah.
+
+Ada garis yang miring,
+ada ukuran yang meleset,
+ada etiket yang salah,
+dan ada tugas yang membuat tidur terasa sebuah kemewahan.
+
+Di tengah semua perjuangan itu,
+hadirlah Asisten Praktikum Gambar Teknik.
+
+Dengan sabar membimbing,
+mengoreksi,
+mengarahkan,
+dan sesekali membuat kami bertanya,
+
+"Ini gambar teknik atau ujian kesabaran?"
+
+Tetapi dari semua revisi itulah,
+kami belajar bahwa ketelitian,
+disiplin,
+dan kerja keras adalah bagian dari seorang calon engineer.
+
+</p>
+
+<hr>
+
+<h2>Nyanyian Anak Gambar Teknik</h2>
+
+<div class="lagu">
+
+🎵<br><br>
+
+Ku tarik garis demi garis,<br>
+Ku ukur sudut dengan pasti.<br>
+Walau revisi datang silih berganti,<br>
+Semangat menggambar takkan berhenti.<br><br>
+
+Asisten datang memberi arahan,<br>
+Kami belajar penuh harapan.<br>
+Semoga setiap perjuangan,<br>
+Berbuah ACC yang membanggakan.<br><br>
+
+Gambar teknik saksi perjuangan,<br>
+Pensil dan mistar jadi teman.<br>
+Walau tugas menjadi beban,<br>
+Semoga nilai menjadi impian.<br>
+
+</div>
+
+<hr>
+
+<h2>Pesan Untuk Asisten</h2>
+
+<p>
+
+Terima kasih telah membimbing kami.
+
+Mengajarkan bahwa garis harus lurus,
+ukuran harus tepat,
+dan kesalahan harus diperbaiki.
+
+Terima kasih telah bersabar,
+meskipun gambar kami terkadang
+lebih abstrak daripada seni modern.
+
+Semoga ilmu yang diberikan
+menjadi bekal bagi kami
+untuk melangkah menuju masa depan.
+
+Jika garis kami salah,
+kami perbaiki.
+
+Jika ukuran kami keliru,
+kami hitung kembali.
+
+Jika gambar kami direvisi,
+kami kerjakan lagi.
+
+Dan setelah semua perjuangan,
+lembur,
+tugas,
+dan revisi yang panjang,
+
+kami hanya berharap mendengar satu kata...
+
+</p>
+
+<div class="amanlah">
+
+AMANLAH
+
+</div>
+
+<div class="footer">
+
+<br>
+
+Terima Kasih
+Asisten Praktikum Gambar Teknik
+
+<br><br>
+
+"Karena setiap garis yang sempurna,
+berawal dari banyak revisi."
+
+<br><br>
+
+📐📏✏️
+
+</div>
+
+</div>
+
+</body>
+</html>
